@@ -1,0 +1,10 @@
+# WinDivert binaries are downloaded at first run (official signed build), не храним в репо
+WinDivert.dll
+WinDivert64.sys
+WinDivert32.sys
+*.zip
+
+__pycache__/
+*.pyc
+.venv/
+*.log

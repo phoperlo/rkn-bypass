@@ -1,0 +1,10 @@
+# Список доменов для обхода DPI (по одному в строке).
+# Совпадение по суффиксу: rutracker.org покрывает и все поддомены (*.rutracker.org).
+# Свои домены просто дописывай снизу, строки с # — комментарии.
+
+rutracker.org
+rutracker.net
+rutracker.cc
+rutracker.cr
+rutracker.in
+rutracker.wiki
